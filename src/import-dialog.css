@@ -1,0 +1,86 @@
+.import-mode {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  padding: 4px;
+  border-radius: 11px;
+  background: var(--hover);
+}
+
+.import-mode button {
+  min-height: 36px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  color: var(--secondary);
+  font-weight: 550;
+}
+
+.import-mode button[aria-pressed='true'] {
+  background: var(--surface);
+  border-color: var(--stroke);
+  color: var(--accent);
+  box-shadow: var(--shadow);
+}
+
+.import-form .import-target {
+  margin: 14px 0 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--accent-bg);
+}
+
+.import-target strong {
+  display: inline-block;
+  max-width: calc(100% - 7em);
+  vertical-align: bottom;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--accent);
+}
+
+.import-form .notice {
+  font-size: 13px;
+  margin-top: 8px;
+  padding: 7px 12px;
+}
+
+.import-form .model-disclosure {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.import-form textarea {
+  height: clamp(120px, 23dvh, 220px);
+}
+
+.import-form .form-foot small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.import-blank {
+  width: 100%;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--stroke);
+  white-space: normal;
+}
+
+@media (max-width: 420px) {
+  .import-mode button {
+    font-size: 13px;
+    min-height: 40px;
+  }
+
+  .import-mode svg {
+    display: none;
+  }
+
+  .import-form .form-foot {
+    margin-top: 16px;
+    flex-wrap: nowrap;
+  }
+}

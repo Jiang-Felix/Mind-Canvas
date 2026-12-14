@@ -1,0 +1,138 @@
+.technical-text {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.technical-text:not(.technical-inline) {
+  line-height: 1.78;
+  white-space: normal;
+}
+.inspector-body :is(.overview, .notes, .markdown) .technical-text:not(.technical-inline),
+.dialogue > .technical-text {
+  color: var(--secondary);
+}
+.inspector .technical-text p {
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+  white-space: pre-wrap;
+}
+.technical-text > * + * {
+  margin-top: 0.55em;
+}
+.technical-text :is(h1, h2, h3, h4, h5, h6) {
+  font-size: 1.06em;
+  font-weight: 650;
+  letter-spacing: normal;
+  color: var(--text);
+}
+.technical-text :is(ul, ol) {
+  padding-left: 1.45em;
+  list-style: revert;
+}
+.technical-text blockquote {
+  border-left: 3px solid var(--border);
+  padding-left: 0.7em;
+}
+.technical-text a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.technical-text code {
+  font:
+    0.92em/1.55 Consolas,
+    'SFMono-Regular',
+    monospace;
+  color: var(--text);
+  background: color-mix(in srgb, var(--text) 6%, transparent);
+  border-radius: 4px;
+  padding: 0.1em 0.28em;
+  white-space: pre-wrap;
+}
+.technical-text pre {
+  max-width: 100%;
+  overflow: auto;
+  border: 1px solid var(--stroke);
+  background: var(--hover);
+  padding: 10px 12px;
+  border-radius: 8px;
+  tab-size: 4;
+  line-height: 1.5;
+}
+.technical-text pre code {
+  padding: 0;
+  background: none;
+  white-space: pre;
+}
+.technical-table {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.technical-table table {
+  width: 100%;
+  font-size: 0.94em;
+  border-collapse: collapse;
+}
+.technical-table :is(th, td) {
+  border: 1px solid var(--stroke);
+  padding: 6px 8px;
+  min-width: 5em;
+}
+.technical-table th {
+  background: var(--hover);
+}
+.technical-text .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 0.55em 0;
+  padding: 0.2em 0;
+}
+.technical-text .katex {
+  font-size: 1.09em;
+  overflow-wrap: normal;
+}
+.technical-text:not(.technical-inline) :not(.katex-display) > .katex {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  display: inline-block;
+  vertical-align: middle;
+  padding-block: 0.18em;
+}
+.technical-inline .katex-display,
+.technical-inline .katex-display > .katex {
+  display: inline;
+  white-space: normal;
+}
+.technical-inline .katex {
+  font-size: 1em;
+}
+.technical-inline code {
+  white-space: normal;
+}
+.question-copy {
+  min-width: 0;
+}
+.limit .technical-text:has(> p:only-child),
+.limit .technical-text > p:only-child {
+  display: inline;
+}
+.step-reason {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.78;
+  color: var(--secondary);
+}
+.stream-preview {
+  max-height: 175px;
+  margin-top: 8px;
+  overflow: auto;
+  color: var(--text);
+}
+.stream-preview .technical-text p {
+  max-height: none;
+  overflow: visible;
+  margin-top: 0;
+}
